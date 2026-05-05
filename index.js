@@ -111,6 +111,7 @@ let horror = document.querySelector("#horror");
 let drama = document.querySelector("#drama");
 let sci_fi = document.querySelector("#sci_fi");
 
+// -------------- function for movies object 
 function AllMovies(film) {
   dom_container.innerHTML = film
     .map(
